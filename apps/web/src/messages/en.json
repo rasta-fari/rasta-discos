@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "all": "All",
+    "cta": "Sell your Reggae Record"
+  },
+  "hero": {
+    "title": "Personal Reggae Vinyl Collection",
+    "subtitle": "Do you have a reggae record and want to sell it?",
+    "contact": "Get in touch.",
+    "stat": "records in collection"
+  },
+  "search": {
+    "placeholder": "Search by artist or album…"
+  },
+  "grid": {
+    "results": "{count} record{plural}",
+    "seeMore": "View more",
+    "empty": "No records found."
+  },
+  "footer": {
+    "cta": "Sell your Reggae Record",
+    "made": "Made with Claude"
+  },
+  "disc": {
+    "back": "Back to collection",
+    "sku": "SKU",
+    "label": "Label",
+    "year": "Year",
+    "format": "Format",
+    "origin": "Origin",
+    "nacional": "Domestic",
+    "importado": "Import",
+    "share": "Share"
+  }
+}

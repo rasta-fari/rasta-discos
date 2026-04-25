@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Public read for disco images
+    match /discos/{discoId}/{imageFile} {
+      allow read: if true;
+      allow write: if false; // writes via Admin SDK only
+    }
+  }
+}

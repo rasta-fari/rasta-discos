@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  :root {
+    --font-sans: 'DM Sans', sans-serif;
+    --font-display: 'Epilogue', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #0A0A0A;
+    color: #F5F5F5;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #141414; }
+  ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #555; }
+}
+
+@layer components {
+  .input-base {
+    @apply w-full bg-near-black border border-border text-white font-sans text-sm
+           px-3 py-2.5 outline-none transition-colors rounded-sm
+           placeholder:text-muted focus:border-light-muted;
+  }
+
+  .btn-primary {
+    @apply bg-white text-black font-sans font-medium text-xs tracking-widest
+           uppercase px-5 py-2.5 transition-colors hover:bg-near-white
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border border-border text-light-muted font-sans
+           font-medium text-xs tracking-widest uppercase px-5 py-2.5
+           transition-colors hover:border-light-muted hover:text-white
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply bg-transparent border border-danger text-danger font-sans
+           font-medium text-xs tracking-widest uppercase px-5 py-2.5
+           transition-colors hover:bg-danger hover:text-white;
+  }
+
+  .card {
+    @apply bg-near-black border border-border;
+  }
+
+  .label {
+    @apply block text-xs tracking-widest uppercase text-muted mb-1.5;
+  }
+
+  .badge {
+    @apply inline-block text-xs font-medium tracking-wider uppercase
+           px-2.5 py-1 border;
+  }
+
+  .badge-success { @apply badge border-success text-success; }
+  .badge-muted   { @apply badge border-border text-muted; }
+  .badge-warning { @apply badge border-warning text-warning; }
+}

@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Discos: public read (publicados only), admin write
+    match /discos/{id} {
+      allow read: if resource.data.status == 'publicado';
+      allow write: if false; // writes via Admin SDK server-side only
+    }
+
+    // Config: public read, admin write
+    match /config/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Categorias: public read, admin write
+    match /categorias/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Admin users: no client access
+    match /adminUsers/{id} {
+      allow read, write: if false;
+    }
+  }
+}

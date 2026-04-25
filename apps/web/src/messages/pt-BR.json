@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "all": "Todos",
+    "cta": "Compro seu Vinil de Reggae"
+  },
+  "hero": {
+    "title": "Coleção Pessoal de Discos de Reggae",
+    "subtitle": "Você tem um disco de reggae e quer vendê-lo?",
+    "contact": "Entre em contato comigo.",
+    "stat": "discos na coleção"
+  },
+  "search": {
+    "placeholder": "Buscar por artista ou álbum…"
+  },
+  "grid": {
+    "results": "{count} disco{plural}",
+    "seeMore": "Ver mais",
+    "empty": "Nenhum disco encontrado."
+  },
+  "footer": {
+    "cta": "Compro seu Vinil de Reggae",
+    "made": "Made with Claude"
+  },
+  "disc": {
+    "back": "Voltar à coleção",
+    "sku": "SKU",
+    "label": "Gravadora",
+    "year": "Ano",
+    "format": "Formato",
+    "origin": "Origem",
+    "nacional": "Nacional",
+    "importado": "Importado",
+    "share": "Compartilhar"
+  }
+}
